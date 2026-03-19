@@ -1,2 +1,3 @@
-# ultra-recipe-manager-psex
-Automated issue comment bot repository
+# Ultra Recipe Manager Psex
+
+Automated issue comment bot repository.
